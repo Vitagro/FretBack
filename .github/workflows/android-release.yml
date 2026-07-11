@@ -23,8 +23,8 @@ jobs:
 
       - name: Build web assets and sync Capacitor
         env:
-          NEXT_PUBLIC_SUPABASE_URL: https://jkrqlqrkvvmmmyjbdcrn.supabase.co
-          NEXT_PUBLIC_SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImprcnFscXJrdnZtbW15amJkY3JuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODM2OTUzNDAsImV4cCI6MjA5OTI3MTM0MH0.kZb9DNQNAXS81tTnOTaRAjjGoBssg79MRbNoa2nXOhQ
+          NEXT_PUBLIC_SUPABASE_URL: https://awmeztihnsutbgbvikdz.supabase.co
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: sb_publishable_OML_WSWcNRISEE35zIlSJQ_Bjka9V6B
         run: npm run android:sync
 
       - uses: actions/setup-java@v4
