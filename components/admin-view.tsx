@@ -140,7 +140,7 @@ export function AdminView() {
         clientId: `manuel-${crypto.randomUUID()}`, // client non-inscrit (négocié par téléphone/WhatsApp)
         clientNom: form.clientNom.trim(), clientTelephone: form.clientTelephone.trim(),
         cargoDescription: form.cargoDescription.trim(), prix: Number(form.prix) || target.prixSuggere,
-        creePar: "admin", adminId: user.id,
+        creePar: "admin",
       })
       toast({ title: "Retour affecté ✅" })
       setTarget(null)
