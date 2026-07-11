@@ -12,8 +12,8 @@ import { createProfile, createVehicule } from "@/lib/store"
 import { useToast } from "@/hooks/use-toast"
 import type { Role, VehiculeType } from "@/lib/types"
 
-// Gate simple par PIN partagé — même principe que les autres apps du groupe
-// (dissuasif, pas un compte admin individuel ; suffisant pour un outil interne).
+// Gate simple par PIN partagé (dissuasif, pas un compte admin individuel ;
+// suffisant pour un outil interne).
 const ADMIN_PIN = "fretback2026"
 
 export function Onboarding() {
@@ -120,7 +120,7 @@ export function Onboarding() {
         <Card className="w-full max-w-sm">
           <CardHeader>
             <CardTitle className="text-base flex items-center gap-2"><ShieldCheck className="h-4 w-4" /> Accès administrateur</CardTitle>
-            <CardDescription>Code fourni par l'équipe VitaCore.</CardDescription>
+            <CardDescription>Code fourni par l'équipe Vita Logi.</CardDescription>
           </CardHeader>
           <CardContent className="space-y-3">
             <Input type="password" value={adminPin} onChange={e => setAdminPin(e.target.value)}
