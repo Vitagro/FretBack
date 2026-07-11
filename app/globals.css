@@ -1,0 +1,84 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+:root {
+  --background: 210 20% 98%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+  --primary: 217 71% 40%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 220 24% 95%;
+  --secondary-foreground: 222 47% 11%;
+  --muted: 220 24% 95%;
+  --muted-foreground: 220 9% 46%;
+  --accent: 28 88% 53%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 220 20% 90%;
+  --input: 220 20% 90%;
+  --ring: 217 71% 40%;
+  --chart-1: 217 71% 40%;
+  --chart-2: 28 88% 53%;
+  --chart-3: 173 58% 39%;
+  --chart-4: 280 65% 60%;
+  --chart-5: 340 75% 55%;
+  --radius: 0.9rem;
+}
+
+.dark {
+  --background: 224 45% 8%;
+  --foreground: 210 20% 96%;
+  --card: 224 38% 11%;
+  --card-foreground: 210 20% 96%;
+  --popover: 224 38% 11%;
+  --popover-foreground: 210 20% 96%;
+  --primary: 217 71% 55%;
+  --primary-foreground: 224 45% 8%;
+  --secondary: 224 28% 16%;
+  --secondary-foreground: 210 20% 96%;
+  --muted: 224 28% 16%;
+  --muted-foreground: 220 15% 65%;
+  --accent: 28 88% 58%;
+  --accent-foreground: 224 45% 8%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 224 28% 18%;
+  --input: 224 28% 18%;
+  --ring: 217 71% 55%;
+  --chart-1: 217 71% 55%;
+  --chart-2: 28 88% 58%;
+  --chart-3: 173 58% 45%;
+  --chart-4: 280 65% 65%;
+  --chart-5: 340 75% 60%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  overscroll-behavior: none;
+}
+
+/* Leçons de la session FreshLink : appliquées dès le départ ici plutôt que
+   découvertes/corrigées après coup.
+   - text-size-adjust : sans ça, le réglage OS "zoom d'écran" (Samsung One UI
+     notamment) fait grossir toute la mise en page indépendamment du CSS.
+   - anti-débordement horizontal : aucun élément ne doit pousser la page
+     au-delà de la fenêtre.
+   - zones sûres : espace pour la barre de navigation gestuelle Android. */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+html, body { max-width: 100%; overflow-x: hidden; }
+img, video, canvas { max-width: 100%; }
+
+.pt-safe-top { padding-top: calc(env(safe-area-inset-top) + 0.75rem); }
+.pb-safe-nav { padding-bottom: max(env(safe-area-inset-bottom), 10px); }

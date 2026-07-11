@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FretBack</string>
+    <string name="title_activity_main">FretBack</string>
+    <string name="package_name">com.fretback.app</string>
+    <string name="custom_url_scheme">com.fretback.app</string>
+</resources>
