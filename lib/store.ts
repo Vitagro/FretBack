@@ -46,6 +46,20 @@ export async function createProfile(data: { nom: string; telephone: string; emai
   return profile
 }
 
+// ── Flotte propre (Vita Logi) — profil fixe utilisé par l'onglet "Ma Flotte"
+//    de l'admin pour publier ses propres retours, distincts des transporteurs
+//    externes de la marketplace. ────────────────────────────────────────────
+export const OWNER_ID = "00000000-0000-0000-0000-000000000001"
+export const OWNER_NOM = "Vita Logi"
+
+export async function ensureOwnerProfile(): Promise<void> {
+  const { error } = await supabase.from("fretback_profiles").upsert(
+    { id: OWNER_ID, nom: OWNER_NOM, telephone: "", role: "transporteur" },
+    { onConflict: "id", ignoreDuplicates: true },
+  )
+  if (error) throw error
+}
+
 // ── Véhicules ────────────────────────────────────────────────────────────────
 export async function createVehicule(data: {
   transporteurId: string; type: VehiculeType; capaciteKg: number; capaciteM3: number; plaque: string; photoUrl?: string
